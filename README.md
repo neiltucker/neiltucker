@@ -10,7 +10,7 @@
 
 ---
 
-## Sample Courseware Showcase (Built with Courseware Studio AI)
+## Sample Course (Built with Courseware Studio AI)
 
 ### [AI Fundamentals for Knowledge Workers (AFK-001)](https://sample.coursewarestudio.ai/)
 **Interactive Sample Web Course • Complete Instructor Kit • Hosted on STS**  
